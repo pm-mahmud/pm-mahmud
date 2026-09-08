@@ -78,12 +78,12 @@
 
 ###
 
-
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=pm-mahmud&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
+  <img src="https://raw.githubusercontent.com/pm-mahmud/pm-mahmud/trophy-output/trophy.svg" height="150" alt="trophy graph"  />
+</div>
 
 ###
 
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=pm-mahmud.pm-mahmud&"  />
-</div>
 
 ###
